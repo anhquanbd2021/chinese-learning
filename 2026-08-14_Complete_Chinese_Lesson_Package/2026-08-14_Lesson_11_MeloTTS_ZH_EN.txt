@@ -1,0 +1,20 @@
+[ZH] 我住在平阳。
+[EN] I live in Binh Duong.
+
+[ZH] 我在胡志明市工作。
+[EN] I work in Ho Chi Minh City.
+
+[ZH] 胡志明市是越南很有名的城市。
+[EN] Ho Chi Minh City is a famous city in Vietnam.
+
+[ZH] 我觉得他有点奇怪。
+[EN] I think he is a little weird.
+
+[ZH] 他看起来很友好。
+[EN] He looks friendly.
+
+[ZH] 越南菜很好吃。
+[EN] Vietnamese food is delicious.
+
+[ZH] 这部电影很好看。
+[EN] This movie is very good.
